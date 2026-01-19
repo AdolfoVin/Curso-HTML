@@ -1,0 +1,39 @@
+@charset "UTF-8";
+
+/*
+O id em html = é o # em css
+O class em html = é o . em css
+*/
+
+body{
+    background-color: #73f3ed;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: #1f413f;
+}
+
+h1#principal{
+    /* o '#principal é o identificador*/
+    text-align: center;
+    background-color: #68D8D2;
+    color: #06504b;
+
+}
+
+h2{
+    color: #26504E;
+}
+
+.basico{
+    color: rgb(94, 170, 124);
+}
+
+.intermediario{
+    color: rgb(255, 253, 127);
+}
+
+.avancado{
+    color: rgb(238, 123, 123);
+}

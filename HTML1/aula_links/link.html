@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport">
+        <title>Links</title>
+    </head>
+    <body>
+        <script src="index.js"></script>
+        <h1>Trabalhando com links</h1>
+        <p>Esse documento é destinado aos projetos mais simples de html e, portanto, não é tão importante</p>
+        <p>Acessa meu <a href="https://github.com/AdolfoVin/Project_moviewiki" target="_blank" rel="external">repositório no github</a></p>
+        <p>acessa também meu <a href="https://www.youtube.com/watch?v=LeOVXQDsAIY&list=PLHz_
+            AreHm4dkZ9-atkcmcBaMZdmLHft8n&index=27" target="_blank" rel="external">canal do Youtube</a></p>
+        <!--Quando colocamos um link do tipo externo e o _blank aloca o link para ser aberto n em uma página externa ao site
+        sem sobreescrever o original. Geralmente usamos apenas no caso de ir a outra página n pertencente ao site original-->
+        <h1>Link interno são usados para navegação dentro de um mesmo site</h1>
+        <p>Esse é um exemplo de <a href="pag002link.html" rel="next" target="_self">redirecionamento dentro do mesmo site</a>.</p>
+        <!--o target="_self" é só uma educação para validadr que aquele link vai para uma página dentro do próprio site-->
+        <p>Esse link está em outro arquivo, <a href="../link003.html">ESSE</a> é arquivo da página 3.</p>
+
+        <h2>Links para downloads</h2>
+        <ul>
+            <li><a href="livro/Resumo.pdf" download="Resumo.pdf">Para baixar o livro em pdf</a></li>
+            <li><a href="livro/Resumo.zip" download="Resumo.zip" type="application/zip">Livro compactado em zip</a></li>
+            <!--no Brave vai funcionar sem o type-->
+        </ul>
+    </body>
+</html>

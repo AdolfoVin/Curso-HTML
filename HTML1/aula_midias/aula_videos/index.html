@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport">
+        <title>Vídeos com HTML5</title>
+        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    </head>
+    <body>
+        <h1>Vamos hospedar vídeos no próprio servidor</h1>
+
+        <video width="500"  poster="videos/imagens/fot-m.png" controls>
+            <source src="videos/meu-video.mp4" type="video/mp4">
+            <source src="videos/meu-video.webm" type="video/webm">
+            <p>Seu navegador não é capaz de reproduzir o vídeo<a href="videos/meu-video.mp4">
+                Clique aqui para baixar o vídeo no formato mp4.
+            </a></p>
+        </video>
+        <!-- A tag video tem um consumo de banda enorme, pois são carregados no lado do cliente-->
+
+        <h1>Inserindo vídeos do YouTube</h1>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/3hng-hmSv2Y?si=46GA5ZhZB7z7r-0i"
+        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <h1></h1>
+    </body>
+</html>

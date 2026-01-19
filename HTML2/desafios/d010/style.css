@@ -1,0 +1,120 @@
+@charset "UTF-8";
+@font-face {
+    font-family: 'idroid';
+    src: url('pacote-projeto-d010/fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    background-color: #D1C5E1;
+    margin: 0px;
+}
+
+
+header {
+    background-image: linear-gradient(180deg, #9C89B6, #6B528B, #1F0E36);
+    text-align: center;
+    color: white;
+    padding: 10px 0px 0px 0px;
+    margin: 0px; 
+}
+
+main{
+    max-width: 800px;
+    margin: 0px auto 20px;
+    background-color: whitesmoke;
+    padding: 10px 20px 10px 20px;
+    border-radius: 0px 0px 20px 20px;
+    box-shadow: 3px 3px 2px #1f0e3679 ;
+}
+
+a{
+ color: white;
+ text-decoration: none;
+ text-align: justify;
+ margin: auto 15px;
+
+}
+nav{
+    background-color: #1F0E36;
+    text-align: justify;
+    color: white;
+    padding: 7px auto 7px auto;
+}
+
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.video{
+    background-color: #6B528B;
+    padding: 10px;
+}
+
+iframe{
+
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.a{
+    font-weight: 100;
+    font-family: 'idroid', Times, serif;
+}
+
+h2.a{
+    background-color: #D1C5E1;
+    padding:  2px 7px 2px 7px;
+    margin-right: 200px;
+    
+}
+
+footer{
+    color: white;
+    background-color: #1F0E36;
+    text-align: center;
+}
+
+footer > p{
+    margin: 0px;
+}
+
+a#fim{
+    margin: auto;
+}
+
+section#extra {
+    background-color: #D7CCE0;
+    border-radius: 20px;
+    margin: 20px 0px;
+    /* Removi o padding daqui para o título encostar nas bordas */
+    padding: 0; 
+    /* Isso garante que o fundo do h2 não passe por cima da borda arredondada */
+    overflow: hidden; 
+}
+
+section#extra > h2 {
+    background-color: #6B528B;
+    margin: 0px;
+    padding: 10px 20px; /* Padding apenas dentro do título */
+    color: white;
+    font-size: 1.2em;
+}
+
+/* Criamos uma classe ou selecionamos os parágrafos e listas dentro do extra */
+section#extra > p, section#extra > ul {
+    margin: 15px 20px; /* Isso devolve o recuo lateral para o texto */
+}
+
+section#extra > ul {
+    /* O PULO DO GATO: Divide a lista em 2 colunas */
+    columns: 2;
+    /* Faz o checkmark aparecer corretamente nas colunas */
+    list-style-position: inside; 
+}

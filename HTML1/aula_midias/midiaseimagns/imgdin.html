@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport">
+        <title>Imagnes dinâmicas</title>
+        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    </head>
+    <body>
+        <script src="index.js"></script>
+        <h1>Imagens dinâmicas</h1>
+        <p>Tente abrir esse site em vários dispositivos diferentes ou mude o tamanho da janela do navegador</p>
+
+
+        <picture>
+            <source media="(max-width: 750px)" srcset="imagens/fot-p.png" type="image/png">
+            <source media="(max-width: 1050px)" srcset="imagens/fot-m.png" type="image/png">
+            <img src="imagens/fot-g.png" alt="fotog">
+        </picture>
+        <!--O source funciona como um "if" que tem o tamanho da janela como condição (o tamanho da imagem). o 'media' determina a condição
+        e no srcset passsamos qual imagem ele carregará se a condição não for atendida-->
+        <!--no source a ordem importa, sempre coloca os polos primeiro-->
+        <!-- quando o google vê que tem vários usuários saindo do seu site ele "enxerga" como um site ruim-->
+
+        <h1>Reproduzir Áudio</h1>
+        <p>Vamos aprender a reproduzir áudios em HTML5.</p>
+        <audio src="midia/hapymistake.mp3" autoplay controls loop></audio>
+        <!-- se não deer certo usamos a tag audio e colocamos a tag source dentro dela. Ex:-->
+         <audio preload="metadata" autoplay controls>
+            <source src="midia/guanacast-33.mp3" type="audio/mpeg">
+            <source src="midia/guanacast-33.mp3" type="audio/ogg">
+            <source src="midia/guanacast-33.mp3" type="audio/wav">
+            <p>Infelizmente seu navegador não consegue reproduzir áudio.
+                <a href="midia/guanacast-33.mp3">
+                Clique aqui para baixar o arquivo MP3.</a></p> 
+         </audio>
+         <!--Essa tag audio só carrega o <p> se não for possível carregar os outros sources anteriores-->
+    </body>
+</html>

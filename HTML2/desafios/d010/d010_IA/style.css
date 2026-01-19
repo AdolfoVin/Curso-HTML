@@ -1,0 +1,160 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'idroid';
+    src: url('pacote-projeto-d010/fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    background-color: #D1C5E1;
+    margin: 0;
+}
+
+/* HEADER & NAV */
+header {
+    background-image: linear-gradient(180deg, #9C89B6, #6B528B, #1F0E36);
+    text-align: center;
+    color: white;
+    padding: 30px 0 0 0;
+}
+
+header > p {
+    padding: 0 10px 30px 10px;
+    max-width: 600px;
+    margin: auto;
+}
+
+nav {
+    background-color: #1F0E36;
+    padding: 10px;
+    text-align: left;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.4);
+}
+
+nav > a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    margin-right: 10px;
+}
+
+nav > a:hover {
+    background-color: #9C89B6;
+    color: #1F0E36;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    max-width: 800px;
+    min-width: 300px;
+    margin: 0 auto 30px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+img {
+    width: 100%; /* Imagens ficam responsivas */
+    max-width: 600px;
+    display: block;
+    margin: 20px auto;
+}
+
+img#bugdroid {
+    max-width: 300px;
+}
+
+/* TÍTULOS */
+.a {
+    font-family: 'idroid', sans-serif;
+    color: #1F0E36;
+}
+
+h2.a {
+    background-image: linear-gradient(to right, #D1C5E1, transparent);
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+/* VÍDEO RESPONSIVO */
+.video {
+    background-color: #6B528B;
+    margin: 0 -20px 30px -20px;
+    padding: 20px;
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+}
+
+.video > iframe {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+}
+
+/* SEÇÃO EXTRA (CURIOSIDADES) */
+section#extra {
+    background-color: #D7CCE0;
+    border-radius: 20px;
+    margin: 30px 0;
+    padding: 0;
+    overflow: hidden;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.1);
+}
+
+section#extra > h2 {
+    background-color: #6B528B;
+    color: white;
+    margin: 0;
+    padding: 10px 20px;
+    font-size: 1.2em;
+}
+
+.conteudo-extra {
+    padding: 10px 20px;
+}
+
+section#extra ul {
+    list-style-type: '✓ ';
+    columns: 2;
+    list-style-position: inside;
+    padding: 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1F0E36;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+footer a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* AJUSTES PARA TELAS PEQUENAS */
+@media (max-width: 600px) {
+    section#extra ul {
+        columns: 1;
+    }
+    nav {
+        text-align: center;
+    }
+}
